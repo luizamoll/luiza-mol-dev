@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imob Control · Cada parcela cobrada certa</title>
+<meta name="description" content="Para loteadoras: reajuste na data certa, comissão sem briga e fechamento do mês sem susto.">
+<link rel="preload" href="vendor/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="imob.css">
+</head>
+<body class="imob">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- Ícones Lucide (ISC) -->
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 17h6v-6"/><path d="m22 17-8.5-8.5-5 5L2 7"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 2v3"/><path d="M17 15.5v1.7l1 .625"/><path d="M21 8.936V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.935"/><path d="M3 9h9.873"/><path d="M8 2v3"/><circle cx="17" cy="17" r="5"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></symbol>
+  <symbol id="i-sheet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M8 13h2"/><path d="M14 13h2"/><path d="M8 17h2"/><path d="M14 17h2"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="m19 8 3 8a5 5 0 0 1-6 0zV7"/><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1"/><path d="m5 8 3 8a5 5 0 0 1-6 0zV7"/><path d="M7 21h10"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v5"/><path d="M12 16.5h.01"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+</svg>
+
+<header class="bar"><div class="wrap">
+  <a class="brand logo-mark" href="index.html"><span class="lm"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="13" width="4" height="8" rx="1"/><rect x="10" y="9" width="4" height="12" rx="1"/><rect x="17" y="4" width="4" height="17" rx="1"/></svg></span><b>ImobControl</b></a>
+  <nav><a href="#video">Ver em 30s</a><a href="#conferir">Quanto estou perdendo?</a><a href="#caso">Caso real</a><a href="sobre.html">Quem fez</a><a class="b b-pri b-sm" href="#contato">Conversar</a></nav>
+</div></header>
+
+<main>
+<section class="hero2"><div class="wrap">
+  <div>
+    <span class="kicker">Para loteadoras e quem vende lote parcelado</span>
+    <h1 class="h1">Cada parcela cobrada certa. <em>Sem perder o sono.</em></h1>
+    <p class="lede">Reajuste esquecido, comissão que vira discussão, planilha que só uma pessoa entende. Cada erro é dinheiro que não volta e um cliente que perde a confiança. O ImobControl confere tudo por você.</p>
+    <div class="actions"><a class="b b-pri" href="#conferir">Descobrir quanto estou perdendo <svg class="ico"><use href="#i-arrow"/></svg></a><a class="b b-sec" href="#contato">Falar com a Luiza</a></div>
+    <div class="assure"><span><svg class="ico"><use href="#i-check"/></svg>Sem fidelidade</span><span><svg class="ico"><use href="#i-check"/></svg>Sem multa para sair</span><span><svg class="ico"><use href="#i-check"/></svg>Seus dados são seus</span></div>
+  </div>
+  <div class="live" aria-label="Exemplo de conferência">
+    <div class="live-h"><b>Conferindo a carteira</b><span class="pulse"><i></i><span id="liveState">exemplo</span></span></div>
+    <ul class="rows" id="liveRows">
+      <li data-s="ok"><div>Lote 12 · Quadra B<small>Parcela 18 de 120</small></div><span class="mono">R$ 1.342,56</span><span class="st"><svg class="ico" style="width:14px;height:14px"><use href="#i-check"/></svg></span></li>
+      <li data-s="bad"><div>Lote 07 · Quadra A<small>Reajuste de março esquecido</small></div><span class="mono">− R$ 159,50</span><span class="st"><svg class="ico" style="width:14px;height:14px"><use href="#i-alert"/></svg></span></li>
+      <li data-s="ok"><div>Lote 31 · Quadra C<small>Parcela 42 de 96</small></div><span class="mono">R$ 1.063,96</span><span class="st"><svg class="ico" style="width:14px;height:14px"><use href="#i-check"/></svg></span></li>
+      <li data-s="bad"><div>Lote 03 · Quadra A<small>Cobrado sem o reajuste do ano</small></div><span class="mono">− R$ 237,60</span><span class="st"><svg class="ico" style="width:14px;height:14px"><use href="#i-alert"/></svg></span></li>
+      <li data-s="ok"><div>Lote 22 · Quadra D<small>Quitado, preservado</small></div><span class="mono">R$ 0,00</span><span class="st"><svg class="ico" style="width:14px;height:14px"><use href="#i-check"/></svg></span></li>
+    </ul>
+    <div class="live-f"><small>Dinheiro que não estava entrando<br>só nestas 5 parcelas</small><strong class="mono" id="liveTotal" data-to="397.10">R$ 0,00</strong></div>
+  </div>
+</div></section>
+
+<section class="proof" aria-label="Caso real em números"><div class="wrap">
+  <div><strong class="mono">4.425</strong><span>parcelas corrigidas numa loteadora de Minas</span></div>
+  <div><strong class="mono">24</strong><span>contratos com a conta fechando de novo</span></div>
+  <div><strong class="mono">98</strong><span>quitações preservadas, sem susto para o cliente</span></div>
+</div></section>
+
+<section id="video" class="sec" style="padding-bottom:40px"><div class="wrap">
+  <p class="eyebrow2">Veja em 30 segundos</p>
+  <h2 class="h2 rise">Do susto ao mês fechado.</h2>
+  <div class="film rise" id="film" aria-label="Demonstração animada do ImobControl">
+    <span class="tag">Animação ilustrativa, dados de exemplo</span>
+    <div class="scene" data-t="6">
+      <p class="cap">Segunda-feira, 8h. <em>A planilha de sempre.</em></p>
+      <div class="sheet"><div><span>Lote 12 · Qd B</span><span>15/03</span><span>R$ 1.342,56</span><i>?</i></div><div><span>Lote 07 · Qd A</span><span>15/03</span><span>R$ 1.200,00</span><i>?</i></div><div><span>Lote 31 · Qd C</span><span>10/08</span><span>R$ 1.063,96</span><i>?</i></div><div><span>Lote 03 · Qd A</span><span>01/01</span><span>R$ 2.000,00</span><i>?</i></div></div>
+    </div>
+    <div class="scene" data-t="7">
+      <p class="cap">O reajuste de março ficou para trás. <em>Ninguém viu.</em></p>
+      <div class="sheet"><div><span>Lote 12 · Qd B</span><span>15/03</span><span>R$ 1.342,56</span><i>?</i></div><div class="bad"><span>Lote 07 · Qd A</span><span>15/03</span><span>R$ 1.200,00</span><i>−159</i></div><div><span>Lote 31 · Qd C</span><span>10/08</span><span>R$ 1.063,96</span><i>?</i></div><div class="bad"><span>Lote 03 · Qd A</span><span>01/01</span><span>R$ 2.000,00</span><i>−237</i></div></div>
+    </div>
+    <div class="scene" data-t="8">
+      <p class="cap">O ImobControl confere <em>contrato por contrato.</em></p>
+      <div class="sheet" id="filmFix"><div><span>Lote 12 · Qd B</span><span>15/03</span><span>R$ 1.342,56</span><i>✓</i></div><div><span>Lote 07 · Qd A</span><span>15/03</span><span>R$ 1.342,56</span><i>✓</i></div><div><span>Lote 31 · Qd C</span><span>10/08</span><span>R$ 1.063,96</span><i>✓</i></div><div><span>Lote 03 · Qd A</span><span>01/01</span><span>R$ 2.237,60</span><i>✓</i></div></div>
+    </div>
+    <div class="scene" data-t="9">
+      <p class="cap">Fechamento do mês: tudo batendo. <em>E a noite é de descanso.</em></p>
+      <div class="kpi"><div><small>Recuperado por mês</small><b>R$ 397</b></div><div><small>Recuperado no ano</small><b>R$ 4.765</b></div><div><small>Parcelas conferidas</small><b>100%</b></div></div>
+    </div>
+    <div class="ctrl"><button type="button" id="filmBtn" aria-label="Pausar">❚❚</button><div class="bar2"><i id="filmBar"></i></div></div>
+    <button type="button" class="big-play" id="filmPlay"><span>▶ Assistir</span></button>
+  </div>
+</div></section>
+
+<section class="sec" id="voce" style="padding-bottom:40px"><div class="wrap">
+  <p class="eyebrow2">Com sinceridade</p>
+  <h2 class="h2 rise">Quantas dessas já aconteceram com você?</h2>
+  <div class="scenes rise" role="group" aria-label="Situações">
+    <button type="button" aria-pressed="false">📞 Cliente ligou reclamando do valor do boleto</button>
+    <button type="button" aria-pressed="false">🗓️ Descobri um reajuste esquecido meses depois</button>
+    <button type="button" aria-pressed="false">🤝 A comissão do corretor virou discussão</button>
+    <button type="button" aria-pressed="false">📊 O sócio perguntou quanto entrou e eu não sabia na hora</button>
+    <button type="button" aria-pressed="false">💵 Cliente pagou só uma parte e eu não tinha como registrar</button>
+    <button type="button" aria-pressed="false">🚪 Cliente quis desistir e eu não sabia quanto devolver</button>
+    <button type="button" aria-pressed="false">😰 Só uma pessoa entende a planilha, e ela vai sair de férias</button>
+  </div>
+  <p class="scene-say" id="sceneSay" aria-live="polite">Toque nas que já aconteceram.</p>
+</div></section>
+
+<section id="conferir" class="sec" style="padding-top:40px"><div class="wrap">
+  <p class="eyebrow2">Grátis, em 1 minuto</p>
+  <h2 class="h2 rise">Quanto isso pesa no seu bolso?</h2>
+  <p class="sub2 rise">Faça a conta com os seus números. É grátis, sem cadastro, e nada sai do seu computador.</p>
+  <div class="tool2 rise">
+    <div class="seg" role="tablist"><span class="thumb" aria-hidden="true"></span>
+      <button role="tab" data-tab="tabP" aria-selected="true">Quanto estou deixando na mesa?</button>
+      <button role="tab" data-tab="tabU" aria-selected="false">Esse reajuste tá certo?</button>
+      <!-- Aba do distrato escondida até um advogado conferir. Para voltar: apague o atributo hidden. -->
+      <button role="tab" data-tab="tabD" aria-selected="false" hidden>Cliente quer desistir?</button>
+      <button role="tab" data-tab="tabR" aria-selected="false">Tenho planilha</button>
+    </div>
+
+    <div id="tabP" class="panel" role="tabpanel">
+      <form id="fP" class="ins" onsubmit="return false">
+        <p class="hint2">Um reajuste esquecido parece pouco. Somado em todos os contratos, o ano inteiro, vira um susto.</p>
+        <label class="field"><span>Quantos contratos ficaram sem reajuste?</span><input name="contratos" inputmode="numeric" placeholder="24"></label>
+        <label class="field"><span>Valor médio da parcela</span><input name="parcela" inputmode="decimal" placeholder="R$ 1.000,00"></label>
+        <label class="field"><span>O contrato reajusta por</span><select name="indice"><option value="IPCA">IPCA</option><option value="IGPM">IGP-M</option><option value="INCC">INCC</option></select></label>
+      </form>
+      <div id="pOut" class="res" aria-live="polite"><p class="empty">Preencha ao lado. A resposta aparece na hora.</p></div>
+    </div>
+
+    <div id="tabU" class="panel" role="tabpanel" hidden>
+      <form id="fU" class="ins" onsubmit="return false">
+        <p class="hint2">Pegue um carnê qualquer e confira.</p>
+        <label class="field"><span>Data do contrato</span><input name="data" placeholder="15/03/2024"></label>
+        <label class="field"><span>Vencimento da parcela</span><input name="venc" placeholder="15/04/2026"></label>
+        <label class="field"><span>Valor da parcela no contrato</span><input name="original" inputmode="decimal" placeholder="1.200,00"></label>
+        <label class="field"><span>Valor que foi cobrado</span><input name="cobrado" inputmode="decimal" placeholder="1.342,56"></label>
+        <label class="field"><span>Reajuste do contrato</span><select name="indice"><option value="IPCA">IPCA</option><option value="IGPM">IGP-M</option><option value="INCC">INCC</option><option value="TAXA">Taxa fixa por ano</option></select></label>
+        <label class="field" id="taxaField" hidden><span>Taxa fixa (% ao ano)</span><input name="taxa" inputmode="decimal" placeholder="11,88"></label>
+      </form>
+      <div id="uOut" class="res" aria-live="polite"><p class="empty">Preencha ao lado.</p></div>
+    </div>
+
+    <div id="tabD" class="panel" role="tabpanel" hidden>
+      <form id="fD" class="ins" onsubmit="return false">
+        <p class="hint2">Cliente ligou dizendo que não consegue mais pagar. Antes de responder, saiba o tamanho da conta.</p>
+        <label class="field"><span>Valor do contrato, atualizado</span><input name="contrato" inputmode="decimal" placeholder="100.000,00"></label>
+        <label class="field"><span>Quanto o cliente já pagou</span><input name="pago" inputmode="decimal" placeholder="20.000,00"></label>
+        <label class="field"><span>O cliente construiu ou usou o lote?</span><select name="usou"><option value="nao">Não, o lote está vazio</option><option value="sim">Sim, usou o lote</option></select></label>
+        <label class="field" id="mesesField" hidden><span>Por quantos meses usou?</span><input name="meses" inputmode="numeric" placeholder="12"></label>
+      </form>
+      <div id="dOut" class="res" aria-live="polite"><p class="empty">Preencha ao lado.</p></div>
+    </div>
+
+    <div id="tabR" class="panel" role="tabpanel" hidden>
+      <div class="ins">
+        <p class="hint2">Tem a planilha de parcelas? Abra aqui e veja todas de uma vez.</p>
+        <label class="field"><span>Uma linha por parcela: contrato; data do contrato; vencimento; valor no contrato; valor cobrado; reajuste</span></label>
+        <textarea id="csv" spellcheck="false" placeholder="L-101;15/03/2024;15/04/2026;1.200,00;1.342,56;IPCA"></textarea>
+        <div class="actions"><button class="b b-pri b-sm" id="run" type="button">Conferir</button><button class="b b-sec b-sm" id="demo" type="button">Ver um exemplo</button><label class="b b-sec b-sm file2"><svg class="ico" style="width:16px;height:16px"><use href="#i-sheet"/></svg>Abrir planilha<input type="file" id="file" accept=".csv,.txt,.xlsx,.xls,.ods"></label></div>
+        <p class="fine2">Índices oficiais até <span id="idxDate">—</span>. Seu contrato usa outra regra? Me conta.</p>
+      </div>
+      <div id="out" class="res" aria-live="polite"><p class="empty">O resultado aparece aqui.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="caso" class="sec" style="padding-top:0"><div class="wrap">
+  <p class="eyebrow2">Caso real</p>
+  <h2 class="h2 rise">Uma loteadora de Minas voltou a confiar nos próprios números.</h2>
+  <div class="story rise">
+    <div class="before"><h3>Antes</h3><p>24 contratos em planilhas que não batiam. Reajuste feito na mão. Medo de cobrar errado e perder a confiança do cliente.</p></div>
+    <div class="after"><h3>Depois</h3><p>Cada contrato conferido. 4.425 parcelas corrigidas sem tocar nas 98 já quitadas. O fechamento do mês num lugar só.</p></div>
+  </div>
+  <div class="benefits">
+    <div class="rise"><svg class="ico"><use href="#i-cal"/></svg><b>Nunca mais esquecer um reajuste</b><span>Chegou o aniversário do contrato, a parcela já sai com o valor novo.</span></div>
+    <div class="rise"><svg class="ico"><use href="#i-scale"/></svg><b>Comissão sem discussão</b><span>Corretor e sócio veem a mesma conta. Ninguém precisa desconfiar de ninguém.</span></div>
+    <div class="rise"><svg class="ico"><use href="#i-down"/></svg><b>Saber quanto entrou, na hora</b><span>Quem pagou, quem atrasou e quanto falta, sem abrir planilha.</span></div>
+    <div class="rise"><svg class="ico"><use href="#i-hand"/></svg><b>Sem amarra nenhuma</b><span>Sem fidelidade e sem multa. Se um dia quiser sair, leva tudo numa planilha.</span></div>
+  </div>
+</div></section>
+
+<section id="contato" class="sec" style="padding-top:0"><div class="wrap talk">
+  <div>
+    <p class="eyebrow2">Conversa sem compromisso</p>
+    <h2 class="h2">Me conta do seu loteamento.</h2>
+    <p class="sub2">Você me conta como é hoje. Eu te mostro, com os seus números, onde o dinheiro está escapando. Se não fizer sentido para você, tudo bem: a conversa continua de graça.</p>
+    <div class="sig"><span class="av">LM</span><div><b>Luiza Mol</b><small>Belo Horizonte · responde pessoalmente</small></div></div>
+  </div>
+  <form id="form">
+    <label class="field"><span>Seu nome</span><input name="nome" required></label>
+    <label class="field"><span>Nome da loteadora</span><input name="empresa"></label>
+    <label class="field"><span>O que mais tira o seu sono hoje?</span></label>
+    <textarea name="dor" placeholder="Ex.: não sei se os reajustes estão certos; a comissão sempre dá discussão…" required></textarea>
+    <button class="b b-pri" type="submit">Enviar <svg class="ico"><use href="#i-arrow"/></svg></button>
+    <p class="fine2" id="formMsg"></p>
+  </form>
+</div></section>
+</main>
+
+<footer class="foot2"><div class="wrap"><span>ImobControl, por Luiza Mol · Belo Horizonte · <a href="mailto:mluizamoll@gmail.com">mluizamoll@gmail.com</a></span><a href="carne.html">Vende no carnê? Ferramentas grátis</a></div></footer>
+<script src="config.js"></script>
+<script src="vendor/xlsx.full.min.js"></script>
+<script src="data/indices.js"></script>
+<script src="audit.js"></script>
+<script src="sample.js"></script>
+<script src="loteadora-calc.js"></script>
+<script src="loteadora.js"></script>
+</body>
+</html>

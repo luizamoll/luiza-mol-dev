@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luiza Mol Dev · Sistemas e automações que fazem a conta fechar</title>
+<meta name="description" content="Sistemas, catálogos e automações para pequenas empresas de BH. Menos erro manual, mais venda pelo WhatsApp.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="index.html">luiza<span>mol</span>.dev</a>
+  <nav><a href="#crediario">Conferir carnê</a><a href="index.html">Loteadoras</a><a href="sobre.html">Quem fez</a><a class="btn sm" href="#contato">Conversar</a></nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Para quem vende no fiado e no carnê · grátis</p>
+    <h1>Vender fiado é confiar. <em>Receber não precisa ser sofrido.</em></h1>
+    <p class="lead">Chega de caderno sumido, cliente que some e aquela vergonha de cobrar. Aqui você escreve a cobrança com jeitinho, confere se o carnê tá certo e descobre quanto dinheiro tá na rua.</p>
+    <div class="cta"><a class="btn" href="#crediario">Quero testar agora</a><a class="btn ghost" href="#contato">Quero ajuda de gente</a></div>
+  </div>
+  <div class="float-card" aria-hidden="true">
+    <div class="fc-head" title="Exemplo ilustrativo"><span></span><span></span><span></span><b>Exemplo · Crediário</b></div>
+    <div class="fc-kpis">
+      <div><small>Carnês lidos</small><strong>48</strong></div>
+      <div><small>Com problema</small><strong>11</strong></div>
+      <div><small>Atrasados</small><strong>6</strong></div>
+    </div>
+    <div class="fc-bars"><i style="height:40%"></i><i style="height:55%"></i><i style="height:48%"></i><i style="height:70%"></i><i style="height:62%"></i><i style="height:85%"></i><i style="height:78%"></i></div>
+    <div class="fc-row ok">✓ Multa até 2% em 37 carnês</div>
+    <div class="fc-row warn">! 11 carnês com juros acima de 1% ao mês</div>
+  </div>
+</section>
+
+
+<section id="crediario" class="section tool">
+  <h2>Escolha o que te tira o sono</h2>
+  <div class="cta" role="tablist"><button class="btn" data-tab="tabM" role="tab">💬 Cobrar sem climão</button><button class="btn ghost" data-tab="tabK" role="tab">🧾 Meu carnê tá certo?</button><button class="btn ghost" data-tab="tabS" role="tab">💸 Quanto tá na rua?</button><button class="btn ghost" data-tab="tabC" role="tab">📄 Tenho planilha</button></div>
+  <div id="tabM" role="tabpanel">
+  <p class="sub">Cobrar cliente conhecido dá vergonha. A gente escreve por você, com jeitinho.</p>
+  <div class="tool-grid">
+    <div class="contact"><form id="fM" onsubmit="return false">
+      <input name="nome" placeholder="Nome do cliente (ex.: Dona Maria)">
+      <input name="valor" inputmode="decimal" placeholder="Valor da parcela (ex.: 150,00)">
+      <input name="data" placeholder="Quando vence (ex.: dia 10, ontem)">
+      <input name="loja" placeholder="Nome da sua loja">
+      <div class="cta"><button class="btn" type="button" data-tom="carinho">🥰 Com carinho</button><button class="btn ghost" type="button" data-tom="leve">🙂 Leve</button><button class="btn ghost" type="button" data-tom="direto">😐 Direto</button></div>
+    </form></div>
+    <div class="out"><textarea id="msgOut" spellcheck="false" aria-label="Mensagem pronta"></textarea>
+      <div class="cta"><a class="btn" id="msgWa" href="#" target="_blank" rel="noopener">Mandar no WhatsApp</a><button class="btn ghost" id="msgCopy" type="button">Copiar</button></div>
+      <p class="fine" id="msgNote">Você escolhe o contato no WhatsApp. Nada é enviado sem você.</p></div>
+  </div>
+  </div>
+  <div id="tabK" role="tabpanel" hidden>
+  <p class="sub">Loja não pode cobrar mais de 1% de juros por mês no carnê. Será que o seu passa? Descubra agora.</p>
+  <div class="tool-grid">
+    <div class="contact"><form id="fK" onsubmit="return false">
+      <input name="preco" inputmode="decimal" placeholder="Preço à vista (ex.: 1.000,00)">
+      <input name="entrada" inputmode="decimal" placeholder="Entrada, se tiver (ex.: 200,00)">
+      <input name="parcelas" inputmode="numeric" placeholder="Em quantas vezes (ex.: 10)">
+      <input name="parcela" inputmode="decimal" placeholder="Valor de cada parcela (ex.: 110,00)">
+    </form></div>
+    <div id="kOut" class="out"><p class="muted">Preencha ao lado. A resposta aparece aqui na hora. 👀</p></div>
+  </div>
+  </div>
+  <div id="tabS" role="tabpanel" hidden>
+  <p class="sub">Aquele caderno de fiado guarda mais dinheiro do que parece. Faça a conta.</p>
+  <div class="tool-grid">
+    <div class="contact"><form id="fS" onsubmit="return false">
+      <input name="clientes" inputmode="numeric" placeholder="Quantos clientes estão no caderno? (ex.: 40)">
+      <input name="media" inputmode="decimal" placeholder="Quanto cada um deve, em média? (ex.: 300)">
+      <input name="atraso" inputmode="numeric" placeholder="De cada 100, quantos atrasam? (ex.: 25)">
+    </form></div>
+    <div id="sOut" class="out"><p class="muted">Preencha ao lado. 💭</p></div>
+  </div>
+  </div>
+  <div id="tabC" role="tabpanel" hidden>
+  <h2 hidden>Carnê</h2>
+  <p class="sub">Para lojas que vendem no crediário. Cole os carnês e veja juros, multa e informações que podem dar problema. <b>A conta roda no seu navegador. Nenhum dado sai do seu computador.</b></p>
+  <div class="tool-grid">
+    <div>
+      <label for="csvC">Colunas: carnê ou cliente; preço à vista; entrada; nº de parcelas; valor da parcela; multa (%); juros de atraso (% ao mês); o carnê mostra o total a prazo? (S/N)</label>
+      <textarea id="csvC" spellcheck="false" placeholder="Sofá Ana;1.000,00;0;10;105,58;2;1;S"></textarea>
+      <div class="cta"><button class="btn" id="runC">Conferir carnês</button><button class="btn ghost" id="demoC">Usar exemplo fictício</button>
+      <label class="file btn ghost">Abrir planilha (Excel ou CSV)<input type="file" id="fileC" accept=".csv,.txt,.xlsx,.xls,.ods"></label></div>
+      <p class="fine">Referências: loja que não é banco não pode cobrar juros acima de 1% ao mês no crediário (STJ, REsp 1.720.656/MG). Multa por atraso até 2% (Código de Defesa do Consumidor, art. 52). O carnê precisa mostrar preço à vista, parcelas e total a prazo. Isto é uma conferência, não um parecer jurídico.</p>
+    </div>
+    <div id="outC" class="out"><p class="muted">O resultado aparece aqui.</p></div>
+  </div>
+  </div>
+  <div id="tabR" role="tabpanel" hidden>
+  <span id="auditor"></span>
+  <h2 hidden>Reajuste</h2>
+  <p class="sub">Para loteadoras e quem vende parcelado. Cole a planilha e veja quais parcelas estão com o reajuste errado. <b>A conta roda no seu navegador. Nenhum dado sai do seu computador.</b></p>
+  <div class="tool-grid">
+    <div>
+      <label for="csv">Colunas: contrato; data do contrato; vencimento; valor original; valor cobrado; reajuste (taxa anual em %, ou IPCA, IGP-M, INCC)</label>
+      <textarea id="csv" spellcheck="false" placeholder="L-101;15/03/2024;15/04/2026;1.200,00;1.342,56;11,88"></textarea>
+      <div class="cta"><button class="btn" id="run">Conferir</button><button class="btn ghost" id="demo">Usar exemplo fictício</button>
+      <label class="file btn ghost">Abrir planilha (Excel ou CSV)<input type="file" id="file" accept=".csv,.txt,.xlsx,.xls,.ods"></label></div>
+      <p class="fine">Taxa fixa: valor original × (1 + taxa) elevado ao número de aniversários do contrato. Índice oficial: em cada aniversário, aplica o acumulado de 12 meses do índice, terminando <select id="lag"><option value="1" selected>1 mês</option><option value="2">2 meses</option><option value="0">0 mês</option></select> antes do mês do aniversário. Índices do Banco Central, atualizados até <span id="idxDate">—</span>. Se o seu contrato usa outra regra, me conte.</p>
+    </div>
+    <div id="out" class="out"><p class="muted">O resultado aparece aqui.</p></div>
+  </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<section id="contato" class="section contact">
+  <h2>Bora tirar sua loja do caderno?</h2>
+  <p class="sub">Eu sou a Luiza, de BH. Me conta como é aí hoje que eu te respondo, sem enrolação e sem empurrar nada. Indicou uma amiga lojista e ela fechou? Você ganha 1 mês grátis.</p>
+  <form id="form">
+    <input name="nome" placeholder="Seu nome" required>
+    <input name="empresa" placeholder="Nome da loja">
+    <textarea name="dor" placeholder="Conta pra mim: como você anota o fiado hoje? O que mais te dá dor de cabeça?" required></textarea>
+    <button class="btn" type="submit">Enviar</button>
+    <p class="fine" id="formMsg"></p>
+  </form>
+</section>
+
+<footer class="foot">luizamol.dev · Belo Horizonte · <a id="mail" href="mailto:mluizamoll@gmail.com">mluizamoll@gmail.com</a></footer>
+<script src="config.js"></script>
+<script src="vendor/xlsx.full.min.js"></script>
+<script src="data/indices.js"></script>
+<script src="audit.js"></script>
+<script src="sample.js"></script>
+<script src="credit.js"></script>
+<script src="sample-credit.js"></script>
+<script src="quick.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
