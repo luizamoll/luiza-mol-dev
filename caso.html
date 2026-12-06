@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imob Control na prática · Sistema de gestão para loteamento</title>
+<meta name="description" content="Veja o Imob Control funcionando: parcelas, reajuste, atraso com juros e multa e fechamento do mês. Telas reais com dados fictícios.">
+<link rel="preload" href="vendor/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="imob.css">
+<style>
+  .caso-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 22px}
+  .caso-tabs button{border:1px solid var(--n3);background:var(--n0);color:var(--n8);font:550 15px/1 "Geist",sans-serif;padding:12px 18px;border-radius:999px;cursor:pointer}
+  .caso-tabs button[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+  .caso-panel{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}
+  .caso-panel figure{margin:0;border:1px solid var(--n3);border-radius:var(--r-l);overflow:hidden;box-shadow:var(--sh-2);background:var(--n0)}
+  .caso-panel img{display:block;width:100%;height:auto}
+  .caso-side h3{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--n6);margin:0 0 6px;font-weight:600}
+  .caso-side p{margin:0 0 20px;color:var(--n11)}
+  .caso-side .res{color:var(--gain);font-weight:600}
+  .caso-fine{font-size:13.5px;color:var(--n6);margin-top:18px}
+  .caso-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  @media (max-width:900px){.caso-panel{grid-template-columns:1fr}}
+</style>
+</head>
+<body class="imob">
+
+<header class="bar"><div class="wrap">
+  <a class="brand logo-mark" href="index.html"><span class="lm"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="13" width="4" height="8" rx="1"/><rect x="10" y="9" width="4" height="12" rx="1"/><rect x="17" y="4" width="4" height="17" rx="1"/></svg></span><b>ImobControl</b></a>
+  <nav><a href="index.html">Início</a><a href="caso.html">Na prática</a><a href="sobre.html">Quem fez</a><a class="b b-pri b-sm" href="index.html#contato">Conversar</a></nav>
+</div></header>
+
+<main>
+<section class="sec" style="padding-top:64px"><div class="wrap">
+  <p class="eyebrow2">Na prática</p>
+  <h1 class="h2">O sistema funcionando, tela por tela.</h1>
+  <p class="sub2">Uma loteadora com 8 lotes vendidos em 60 parcelas, reajuste anual, juros e multa. Escolha o problema e veja como o Imob Control resolve.</p>
+
+  <div class="caso-tabs" role="tablist" aria-label="Problemas">
+    <button role="tab" aria-selected="true" aria-controls="p1" id="t1">Visão do negócio</button>
+    <button role="tab" aria-selected="false" aria-controls="p2" id="t2">Parcelas</button>
+    <button role="tab" aria-selected="false" aria-controls="p3" id="t3">Atraso e reajuste</button>
+    <button role="tab" aria-selected="false" aria-controls="p4" id="t4">Fechamento do mês</button>
+  </div>
+
+  <div class="caso-panel" role="tabpanel" id="p1" aria-labelledby="t1">
+    <figure><img src="img/caso/painel.jpg" alt="Painel do Imob Control com recebimentos do mês, parcelas em atraso e carteira por empreendimento" width="1600" height="902" loading="eager"></figure>
+    <div class="caso-side">
+      <h3>O problema</h3><p>Para saber como está o negócio, alguém abre várias planilhas e soma à mão.</p>
+      <h3>Como resolve</h3><p>Uma tela mostra o que entrou no mês, quanto está em atraso e quanto cada loteamento já recebeu.</p>
+      <h3>Resultado</h3><p class="res">A resposta para o sócio sai na hora.</p>
+    </div>
+  </div>
+
+  <div class="caso-panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+    <figure><img src="img/caso/parcelas.jpg" alt="Lista de parcelas de uma venda, com pagamento parcial, valor que falta e botão Receber" width="1600" height="902" loading="lazy"></figure>
+    <div class="caso-side">
+      <h3>O problema</h3><p>O cliente paga só uma parte e a planilha não tem onde registrar.</p>
+      <h3>Como resolve</h3><p>Cada pagamento fica guardado. A tela mostra o que foi pago, o que falta e o histórico.</p>
+      <h3>Resultado</h3><p class="res">Nenhum pagamento some e nenhum é cobrado duas vezes.</p>
+    </div>
+  </div>
+
+  <div class="caso-panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+    <figure><img src="img/caso/inadimplencia.jpg" alt="Tela de inadimplência com valor original, reajuste, juros, multa e valor atualizado de cada parcela" width="1600" height="902" loading="lazy"></figure>
+    <div class="caso-side">
+      <h3>O problema</h3><p>Um reajuste fica esquecido, e a conta de juros e multa muda de pessoa para pessoa.</p>
+      <h3>Como resolve</h3><p>O reajuste entra na data do aniversário do contrato. Aqui, a parcela de R$ 2.000 já está em R$ 2.238. Juros e multa saem da regra do contrato.</p>
+      <h3>Resultado</h3><p class="res">Cada parcela cobrada certa, com a conta à vista.</p>
+    </div>
+  </div>
+
+  <div class="caso-panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+    <figure><img src="img/caso/fechamento.jpg" alt="Fechamento mensal com total recebido, unidades em dia e inadimplentes" width="1600" height="902" loading="lazy"></figure>
+    <div class="caso-side">
+      <h3>O problema</h3><p>Fechar o mês leva dias e o número não bate com o banco.</p>
+      <h3>Como resolve</h3><p>O fechamento junta recebimentos, quem está em dia e quem atrasou. Sai em PDF e em planilha.</p>
+      <h3>Resultado</h3><p class="res">O mês fechado vira um registro que não muda depois.</p>
+    </div>
+  </div>
+
+  <p class="caso-fine">Telas reais do sistema em funcionamento. Nomes, valores e empresa são fictícios.</p>
+
+  <div class="caso-cta">
+    <a class="b b-pri" href="index.html#contato">Quero ver com a minha carteira</a>
+    <a class="b b-sec" href="index.html#caso">Ver o caso real em Minas</a>
+  </div>
+</div></section>
+</main>
+
+<footer class="foot2"><div class="wrap"><span>ImobControl, por Luiza Mol · Belo Horizonte · <a href="mailto:mluizamoll@gmail.com">mluizamoll@gmail.com</a></span><a href="sobre.html">Quem fez</a></div></footer>
+
+<script>
+(function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.caso-tabs [role="tab"]'));
+  function show(t) {
+    tabs.forEach(function (b) {
+      var on = b === t;
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.tabIndex = on ? 0 : -1;
+      document.getElementById(b.getAttribute('aria-controls')).hidden = !on;
+    });
+  }
+  tabs.forEach(function (b, i) {
+    b.addEventListener('click', function () { show(b); });
+    b.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return;
+      var n = tabs[(i + d + tabs.length) % tabs.length]; show(n); n.focus();
+    });
+  });
+})();
+</script>
+</body>
+</html>
